@@ -1,5 +1,5 @@
 <details open>
-  <summary>前台</summary>
+  <summary>---------- 前台 ----------</summary>
   <details>
     <summary>商户</summary>
     <ul>
@@ -60,7 +60,7 @@
 
 
 <details open>
-  <summary>后台</summary>
+  <summary>---------- 后台 ----------</summary>
   <details>
     <summary>管理员</summary>
     <ul>
