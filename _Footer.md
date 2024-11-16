@@ -1,119 +1,19 @@
-<details open>
-  <summary>前台</summary>
-  <details>
-    <summary>商户</summary>
-    <ul>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-商户-信息">信息</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>用户</summary>
-    <ul>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-登录">登录</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-获取手机号">获取手机号</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-信息">信息</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-更新头像">更新头像</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-更新用户名">更新用户名</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-收藏列表">收藏列表</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>订单</summary>
-    <ul>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-订单-列表">列表</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-订单-创建">创建</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-订单-详情">详情</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-订单-核销">核销</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>商品</summary>
-    <ul>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-商品-类别">类别</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-商品-列表">列表</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-商品-详情">详情</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-商品-收藏">收藏</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-商品-取消收藏">取消收藏</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>feed</summary>
-    <ul>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-feed-列表">列表</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-feed-详情">详情</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-feed-点赞">点赞</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-feed-取消点赞">取消点赞</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-feed-收藏">收藏</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-feed-取消收藏">取消收藏</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>评论</summary>
-    <ul>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-评论-列表">列表</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-评论-添加">添加</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-评论-删除">删除</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-评论-点赞">点赞</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-评论-取消点赞">取消点赞</a></li>
-    </ul>
-  </details>
+# 状态码
+ 
 
-
-<details open>
-  <summary>后台</summary>
-  <details>
-    <summary>管理员</summary>
-    <ul>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-管理员-登录">登录</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>商户</summary>
-    <ul>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商户-信息">信息</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商户-保存信息">保存信息</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商户-绑定员工">绑定员工</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商户-解绑员工">解绑员工</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商户-员工列表">员工列表</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>用户</summary>
-    <ul>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-用户-列表”>列表</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-用户-详情”>详情</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>订单</summary>
-    <ul>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-订单-列表">列表</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-订单-详情”>详情</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-订单-核销”>核销</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-订单-改变状态”>改变状态</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-订单-退款”>退款</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>商品</summary>
-    <ul>
-     <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商品-列表">列表</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商品-详情">详情</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商品-保存spu">保存spu</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商品-保存spu详情">保存spu详情</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商品-保存sku">保存sku</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商品-类别列表">类别列表</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商品-保存类别">保存类别</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-商品-删除类别">删除类别</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>feed</summary>
-    <ul>
-     <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-feed-列表">列表</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-feed-详情">详情</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-feed-保存">保存</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-feed-评论列表">评论列表</a></li>
-    </ul>
-  </details>
-</details>
+| 状态码 | 状态码信息 |
+|---------|---------|
+| 0   | 成功  |
+| -1   | 普通报错  |
+|  20001 | 签名失败 |
+| 50007  |  登录失败|
+| 50008  | 请登录账号 |
+| 50009  | 登录信息过期，请重新登录账号 |
+|  50010 | 商家信息缺失，缺少merchant_id传参 |
+| 50011  |  商家信息错误，找不到merchant_id对应的商家|
+|  50012 | 平台信息缺失，缺少mp传惨 |
+|  50013 | 参数缺失/错误 |
+| 50014  | 数据不存在 |
+| 50015  | 缺少登录凭证code |
+|  50016  | 没有权限 |
+|  50017 | 数据不可为空，传参过滤后数据没有有效数据 |
