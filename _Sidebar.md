@@ -12,7 +12,7 @@
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-登录">登录</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-获取手机号">获取手机号</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-信息">信息</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-更新头像">更新头像</a></li>
+      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-上传头像">上传头像</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-更新信息">更新信息</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-用户-收藏列表">收藏列表</a></li>
     </ul>
