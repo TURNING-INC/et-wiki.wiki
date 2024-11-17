@@ -80,8 +80,8 @@
   <details>
     <summary>用户</summary>
     <ul>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-用户-列表”>列表</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-用户-详情”>详情</a></li>
+      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-用户-列表">列表</a></li>
+      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-用户-详情">详情</a></li>
     </ul>
   </details>
   <details>
