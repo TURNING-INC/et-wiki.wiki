@@ -16,8 +16,11 @@
 | --- | ---| ---| ---| ---| ---| 
 | token | 管理员token | string | 是 |
 | spu_id | spu id| int | 是 ||
-| sku_list | sku数据 | string | 是 |[{"sku_id":1,"zh_cn_name":"简体","zh_hk_name":"繁体","en_name":"英文","par_value":null,"origin_price":40,"discount_price":30,"inventory":10},
-{"zh_cn_name":"简体2","zh_hk_name":"繁体2","en_name":"英文2","par_value":null,"origin_price":50,"discount_price":40,"inventory":10}] |json字符串|
+| sku_list | sku数据 | string | 是 | |json字符串|
+
+示例：
+[{"sku_id":1,"zh_cn_name":"简体","zh_hk_name":"繁体","en_name":"英文","par_value":null,"origin_price":40,"discount_price":30,"inventory":10},
+{"zh_cn_name":"简体2","zh_hk_name":"繁体2","en_name":"英文2","par_value":null,"origin_price":50,"discount_price":40,"inventory":10}]
 
 注意：
 1.多语言name必填
