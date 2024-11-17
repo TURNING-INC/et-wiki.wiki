@@ -15,7 +15,7 @@
 | 参数名 | 参数标题 | 参数类型 | 必填 | 示例值 | 备注说明 |
 | --- | ---| ---| ---| ---| ---| 
 | token | 管理员token | string | 是 |
-| feed_id | feed id| int | 否 |新建时传0）|
+| feed_id | feed id| int | 否 |新建时传0|
 | cover_url | 封面url| string | 是 ||
 | zh_cn_title | 简体中文标题 | string | 是 | |
 | zh_hk_title | 繁体中文标题 | string | 是 |||
