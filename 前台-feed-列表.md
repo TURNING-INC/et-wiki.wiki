@@ -18,8 +18,8 @@
 | mp | 平台 | string | 是 | wx|
 | language | 语言 | string | 是 |zh-cn|简体中文zh-cn，繁体中文zh-hk，英文en|
 | token | 用户token | string | 否 |
-| page | 用户token | string | 否 |
-| count | 用户token | string | 否 |
+| page | 页数 | int | 否 |1|
+| count | 一页个数 | int | 否 |5|
 
 
 # 响应参数
