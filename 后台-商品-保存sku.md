@@ -27,7 +27,7 @@
 2.更新sku时要有sku_id，新增时就不需要
 3.面值par_value,spu.type=1时必填
 4.spu.discount_type!=null时，discount_price必填
-5.库存inventory必填，>=0|
+5.库存inventory必填，>=0
 
 # 响应参数
 ```json
