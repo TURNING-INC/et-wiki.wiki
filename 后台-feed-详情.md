@@ -67,6 +67,7 @@
         "user": { //作者信息
            "id": 1,
            "username": "ccly"
-       }
+       },
+        "can_edit": true //是否有权编辑，true是false否
 }
 ```
