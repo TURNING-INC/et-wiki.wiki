@@ -18,7 +18,7 @@
 | spu_id | spu id| int | 是 ||
 | zh_cn_detail | 简体中文详情 | string | 是 |[{"type": "image", "url": "https", "height": 100, "width": 50},"type": "text", "value": "哈哈哈"}] |json字符串|
 | zh_hk_detail | 繁体中文详情 | string | 是 |[{"type": "image", "url": "https", "height": 100, "width": 50},"type": "text", "value": "哈哈哈"}]|json字符串|
-| en_detail | 英文详情 | string | 是 |[{"type": "image", "url": "https", "height": 100, "width": 50},"type": "text", "value": "hhh"|]json字符串|
+| en_detail | 英文详情 | string | 是 |[{"type": "image", "url": "https", "height": 100, "width": 50},"type": "text", "value": "hhh"}]|json字符串|
 | zh_cn_notice | 简体中文注意事项 | string | 否 ||这项只要填了一项，所有语言的理应都要填，示例参考detail|
 | zh_hk_notice | 繁体中文注意事项 | string | 否 |||
 | en_notice | 英文注意事项 | string | 否 ||
