@@ -32,6 +32,12 @@
             "width": 100,
             "height" : 100
         },
+        "banner": [
+            {
+                "url": "http://",
+                "type": 0 //0图片，1视频
+            }
+        ],
         "zh_cn_title": "cn",
         "zh_hk_title": "hk",
         "en_title": "en",
