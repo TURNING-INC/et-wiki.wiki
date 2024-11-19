@@ -29,52 +29,20 @@
     "code": 0,
     "msg": "操作成功",
     "data": {
-        "total": 5, //总数
+        "total": 1, //总数
         "list": [
             {
                 "id": 5,
-                "cover_url": "", //封面图
+                "cover": {
+                   "url": "https",
+                   "width": 100,
+                   "height" : 100
+                }, //封面图
                 "title": "cn", //简体中文标题
                 "like_count": 0, //点赞数
                 "reply_count": 0, //回复数
                 "del_flag": 0, //状态
                 "author_name": "ccly" //作者名
-            },
-            {
-                "id": 4,
-                "cover_url": "",
-                "title": "cn",
-                "like_count": 0,
-                "reply_count": 0,
-                "del_flag": 0,
-                "author_name": "ccly"
-            },
-            {
-                "id": 3,
-                "cover_url": "",
-                "title": "cn",
-                "like_count": 0,
-                "reply_count": 0,
-                "del_flag": 0,
-                "author_name": "ccly"
-            },
-            {
-                "id": 2,
-                "cover_url": "",
-                "title": "cn",
-                "like_count": 0,
-                "reply_count": 0,
-                "del_flag": 0,
-                "author_name": "ccly"
-            },
-            {
-                "id": 1,
-                "cover_url": "",
-                "title": "大保仔feed",
-                "like_count": 0,
-                "reply_count": 0,
-                "del_flag": 0,
-                "author_name": "ccly"
             }
         ]
     }
