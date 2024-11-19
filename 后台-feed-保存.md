@@ -16,13 +16,14 @@
 | --- | ---| ---| ---| ---| ---| 
 | token | 管理员token | string | 是 |
 | feed_id | feed id| int | 否 ||新建时传0|
-| cover_url | 封面url| string | 是 ||
+| cover | 封面url| string | 是 |[ {"url": "http://","type": 0}]|json字符串|
+| banner | banner| string | 是 |[ {"url": "http://","type": 0}]|json字符串|
 | zh_cn_title | 简体中文标题 | string | 是 | |
 | zh_hk_title | 繁体中文标题 | string | 是 |||
 | en_title | 英文标题 | string | 是 ||
-| zh_cn_content | 简体中文内容 | string | 是 | [{"type":"img","url":"https","weight":12,"height":21}]|json字符串|
-| zh_hk_content | 繁体中文内容 | string | 是 | [{"type":"img","url":"https","weight":12,"height":21}]|json字符串|
-| en_content | 英文内容 | string | 是 | [{"type":"img","url":"https","weight":12,"height":21}]|json字符串|
+| zh_cn_content | 简体中文内容 | string | 是 ||
+| zh_hk_content | 繁体中文内容 | string | 是 ||
+| en_content | 英文内容 | string | 是 ||
 |uid | 所属用户id | int | 是 | 1|
 | weight | 权重 | int | 否 |0|
 | del_flag | 状态 | int | 否 |0|0正常，1删除|
