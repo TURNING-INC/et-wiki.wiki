@@ -33,6 +33,12 @@
             "width": 100,
             "height" : 100
         }, //封面图
+        "banner": [
+            {
+                "url": "http://",
+                "type": 0 //0图片，1视频
+            }
+        ],
         "title": "cn", //标题
         "like_count": 0, //点赞数
         "reply_count": 0, //回复数
