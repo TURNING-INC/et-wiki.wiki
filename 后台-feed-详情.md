@@ -27,7 +27,11 @@
         "uid": 1, //作者
         "merchant_id": 1,
         "product_id": 0,
-        "cover_url": "",
+        "cover": {
+            "url": "https",
+            "width": 100,
+            "height" : 100
+        },
         "zh_cn_title": "cn",
         "zh_hk_title": "hk",
         "en_title": "en",
