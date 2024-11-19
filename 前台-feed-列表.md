@@ -30,7 +30,11 @@
     "data": [
         {
             "id": 5,
-            "cover_url": "",
+            "cover": {
+               "url": "https",
+               "width": 100,
+               "height" : 100
+            },
             "title": "cn",
             "like_count": 0,
             "reply_count": 0,
@@ -39,7 +43,11 @@
         },
         {
             "id": 4,
-            "cover_url": "",
+            "cover": {
+               "url": "https",
+               "width": 100,
+               "height" : 100
+            },
             "title": "cn",
             "like_count": 0,
             "reply_count": 0,
@@ -48,7 +56,11 @@
         },
         {
             "id": 3,
-            "cover_url": "",
+            "cover": {
+               "url": "https",
+               "width": 100,
+               "height" : 100
+            },
             "title": "cn",
             "like_count": 0,
             "reply_count": 0,
@@ -57,7 +69,11 @@
         },
         {
             "id": 2,
-            "cover_url": "",
+            "cover": {
+               "url": "https",
+               "width": 100,
+               "height" : 100
+            },
             "title": "cn",
             "like_count": 0,
             "reply_count": 0,
@@ -66,7 +82,11 @@
         },
         {
             "id": 1,
-            "cover_url": "",
+            "cover": {
+               "url": "https",
+               "width": 100,
+               "height" : 100
+            },
             "title": "大保仔feed",
             "like_count": 0,
             "reply_count": 0,
