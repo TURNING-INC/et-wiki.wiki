@@ -90,7 +90,6 @@
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-订单-列表">列表</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-订单-详情">详情</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-订单-核销">核销</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-订单-改变状态">改变状态</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-订单-退款">退款</a></li>
     </ul>
   </details>
