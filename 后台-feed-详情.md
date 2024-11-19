@@ -7,7 +7,7 @@
 
 # 接口地址
 
- 123.57.211.215/backend/p/detail
+ 123.57.211.215/backend/f/detail
 
 
 # 请求参数
