@@ -112,6 +112,7 @@
      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-feed-列表">列表</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-feed-详情">详情</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-feed-保存">保存</a></li>
+      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-feed-删除">删除</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/后台-feed-评论列表">评论列表</a></li>
     </ul>
   </details>
