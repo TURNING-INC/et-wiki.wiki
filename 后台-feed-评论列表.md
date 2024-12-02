@@ -32,7 +32,6 @@
             "reply_count": 0, //回复数
             "created_at": "2024-11-13 17:37:56", //回复时间
             "username": "ccly", //回复人
-            "to_username": "ccly", //被回复人
             "avatar_url": "" //回复人头像
         }
     ]
