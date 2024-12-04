@@ -21,7 +21,8 @@
     <summary>订单</summary>
     <ul>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-订单-列表">列表</a></li>
-      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-订单-创建">创建</a></li>
+      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-订单-下单">下单</a></li>
+      <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-订单-再次发起付款">再次发起付款</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-订单-取消">取消</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-订单-详情">详情</a></li>
       <li><a href="https://github.com/TURNING-INC/easytour-api/wiki/前台-订单-核销">核销</a></li>
