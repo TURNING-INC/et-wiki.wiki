@@ -25,6 +25,7 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-订单-再次发起付款">再次发起付款</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-订单-取消">取消</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-订单-详情">详情</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-订单-核销列表">核销列表</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-订单-核销">核销</a></li>
     </ul>
   </details>
