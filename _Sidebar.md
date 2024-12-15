@@ -4,6 +4,7 @@
     <summary>商户</summary>
     <ul>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商户-信息">信息</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商户-样式">样式</a></li>
     </ul>
   </details>
   <details>
@@ -60,6 +61,12 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-评论-取消点赞">取消点赞</a></li>
     </ul>
   </details>
+  <details>
+    <summary>广告</summary>
+    <ul>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-广告-列表">列表</a></li>
+    </ul>
+  </details>
 
 
 <details open>
@@ -78,6 +85,8 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商户-绑定员工">绑定员工</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商户-解绑员工">解绑员工</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商户-员工列表">员工列表</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商户-样式">样式</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商户-保存样式">保存样式</a></li>
     </ul>
   </details>
   <details>
@@ -117,6 +126,14 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-feed-保存">保存</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-feed-删除">删除</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-feed-评论列表">评论列表</a></li>
+    </ul>
+  </details>
+  <details>
+    <summary>广告</summary>
+    <ul>
+     <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-广告-列表">列表</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-广告-保存">保存</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-广告-删除">删除</a></li>
     </ul>
   </details>
 </details>
