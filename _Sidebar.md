@@ -67,6 +67,12 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-广告-列表">列表</a></li>
     </ul>
   </details>
+  <details>
+    <summary>小程序</summary>
+    <ul>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-小程序-小程序码">小程序码</a></li>
+    </ul>
+  </details>
 
 
 <details open>
