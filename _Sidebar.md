@@ -100,6 +100,7 @@
     <ul>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-用户-列表">列表</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-用户-详情">详情</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-用户-设置分销员">设置分销员</a></li>
     </ul>
   </details>
   <details>
