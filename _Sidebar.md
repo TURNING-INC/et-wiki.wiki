@@ -71,6 +71,7 @@
     <summary>小程序</summary>
     <ul>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-小程序-小程序码">小程序码</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-小程序-短链接">短链接</a></li>
     </ul>
   </details>
 
