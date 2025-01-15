@@ -124,6 +124,10 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-类别列表">类别列表</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-保存类别">保存类别</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-删除类别">删除类别</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-上架">上架</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-下架">下架</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-复制">复制</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-翻译">翻译</a></li>
     </ul>
   </details>
   <details>
