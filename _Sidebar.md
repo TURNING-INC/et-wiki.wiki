@@ -28,6 +28,7 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-订单-详情">详情</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-订单-核销列表">核销列表</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-订单-核销">核销</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-订单-推广订单">推广订单</a></li>
     </ul>
   </details>
   <details>
