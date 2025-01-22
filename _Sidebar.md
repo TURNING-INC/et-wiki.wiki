@@ -40,7 +40,6 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-详情">详情</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-收藏">收藏</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-取消收藏">取消收藏</a></li>
-      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-团购活动列表">团购活动列表</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-团购活动详情">团购活动详情</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-拼团列表">拼团列表</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-拼团详情">拼团详情</a></li>
