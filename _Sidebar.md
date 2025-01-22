@@ -40,6 +40,10 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-详情">详情</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-收藏">收藏</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-取消收藏">取消收藏</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-团购活动列表">团购活动列表</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-团购活动详情">团购活动详情</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-拼团列表">拼团列表</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-商品-拼团详情">拼团详情</a></li>
     </ul>
   </details>
   <details>
@@ -130,6 +134,13 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-下架">下架</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-复制">复制</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-翻译">翻译</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-团购活动列表">团购活动列表</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-团购活动详情">团购活动详情</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-保存团购活动">保存团购活动</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-上架团购活动">上架团购活动</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-下架团购活动">下架团购活动</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-拼团列表">拼团列表</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-参团记录">参团记录</a></li>
     </ul>
   </details>
   <details>
