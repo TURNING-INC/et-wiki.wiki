@@ -18,6 +18,7 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-用户-收藏列表">收藏列表</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-用户-佣金数据">佣金数据</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-用户-佣金提现">佣金提现</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/前台-用户-佣金提现记录">佣金提现记录</a></li>
     </ul>
   </details>
   <details>
