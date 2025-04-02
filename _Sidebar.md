@@ -169,6 +169,7 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-佣金-发放佣金">发放佣金</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-佣金-导出excel">导出excel</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-佣金-提现列表">提现列表</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-佣金-审核提现">审核提现</a></li>
     </ul>
   </details>
 </details>
