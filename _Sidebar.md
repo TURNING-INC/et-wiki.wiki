@@ -101,6 +101,7 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商户-员工列表">员工列表</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商户-样式">样式</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商户-保存样式">保存样式</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商户-保存员工权限">保存员工权限</a></li>
     </ul>
   </details>
   <details>
