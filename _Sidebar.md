@@ -143,6 +143,7 @@
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-下架团购活动">下架团购活动</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-拼团列表">拼团列表</a></li>
       <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-参团记录">参团记录</a></li>
+      <li><a href="https://github.com/TURNING-INC/et-wiki/wiki/后台-商品-发放代金券">发放代金券</a></li>
     </ul>
   </details>
   <details>
