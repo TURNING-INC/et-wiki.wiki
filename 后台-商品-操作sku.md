@@ -17,7 +17,7 @@
 | token | 管理员token | string | 是 |
 | sku_id |sku id|int | 是 |
 | is_promotion |是否promotion的sku|int |否 |0｜
-| op |操作值|int | 否 |1｜0隐藏sku，1展示sku｜
+| op |操作值|int | 否 |1|0隐藏sku，1展示sku|
 
 # 响应参数
 ```json
